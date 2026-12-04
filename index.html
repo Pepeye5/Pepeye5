@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Ayoo, with love 💗</title>
+  <style>
+    :root {
+      --pink: #ff69a7;
+      --deep-pink: #c93678;
+      --soft-pink: #fff0f6;
+      --cream: #fffafc;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      font-family: Georgia, "Times New Roman", serif;
+      color: #54283b;
+      background: linear-gradient(135deg, #ffe5ef, #fff8fb 48%, #ffd6e8);
+    }
+
+    .page {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 18px 70px;
+      text-align: center;
+    }
+
+    .card {
+      margin: 18px 0;
+      padding: 24px 18px;
+      border: 1px solid rgba(255, 105, 167, 0.16);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.82);
+      box-shadow: 0 12px 35px rgba(188, 69, 119, 0.12);
+      backdrop-filter: blur(8px);
+    }
+
+    h1 {
+      margin: 6px 0 10px;
+      color: var(--deep-pink);
+      font-size: clamp(2.2rem, 10vw, 4.2rem);
+      line-height: 1;
+    }
+
+    h2 { color: var(--deep-pink); }
+
+    .subtitle {
+      max-width: 520px;
+      margin: 12px auto;
+      font-size: 1.08rem;
+    }
+
+    .divider {
+      margin: 18px auto;
+      color: var(--pink);
+      letter-spacing: 0.45em;
+    }
+
+    .letter {
+      text-align: left;
+      line-height: 1.75;
+      font-size: 1.03rem;
+    }
+
+    .letter p:first-child { margin-top: 0; }
+
+    .traits {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .trait {
+      padding: 14px 8px;
+      border-radius: 18px;
+      background: var(--soft-pink);
+      font-weight: bold;
+    }
+
+    button {
+      min-height: 48px;
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 20px;
+      color: white;
+      background: linear-gradient(135deg, #ff7bb1, #d94a87);
+      box-shadow: 0 8px 18px rgba(201, 54, 120, 0.22);
+      font: bold 1rem Georgia, serif;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    button:active { transform: scale(0.96); }
+
+    #game {
+      position: relative;
+      height: 330px;
+      overflow: hidden;
+      border: 2px dashed #f6a0c4;
+      border-radius: 20px;
+      background: linear-gradient(180deg, #fff9fc, #ffeaf3);
+      touch-action: none;
+    }
+
+    .heart {
+      position: absolute;
+      width: 58px;
+      height: 58px;
+      border: 0;
+      border-radius: 50%;
+      padding: 0;
+      background: transparent;
+      box-shadow: none;
+      font-size: 44px;
+      line-height: 58px;
+      animation: pop 0.18s ease;
+      user-select: none;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.2); }
+      to { transform: scale(1); }
+    }
+
+    #gameScore {
+      margin: 12px 0 0;
+      color: var(--deep-pink);
+      font-weight: bold;
+    }
+
+    #surprise {
+      display: none;
+      margin: 18px auto 0;
+      max-width: 520px;
+      padding: 20px;
+      border-radius: 18px;
+      background: #fff0f6;
+      line-height: 1.6;
+    }
+
+    #musicList {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .music {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(201, 54, 120, 0.08);
+    }
+
+    .floating-heart {
+      position: fixed;
+      z-index: 1;
+      bottom: -30px;
+      opacity: 0.25;
+      pointer-events: none;
+      animation: floatUp linear forwards;
+    }
+
+    @keyframes floatUp {
+      to {
+        transform: translateY(-110vh) rotate(20deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .page { padding-inline: 12px; }
+      .card { padding-inline: 14px; }
+      .traits { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="divider">♥ ♥ ♥</div>
+      <h1>Ayoo</h1>
+      <p class="subtitle">
+        For <strong>Ayomilekan</strong>, the girl I call <strong>Babyy</strong> 💗
+      </p>
+      <div class="divider">♥ ♥ ♥</div>
+    </section>
+
+    <section class="card letter">
+      <h2>A little letter, just for you</h2>
+      <p>
+        Babyy,
+      </p>
+      <p>
+        Today, I finally found the courage to tell you how I feel.
+        And somehow, I’m even happier because your reply felt so positive.
+        Maybe this is the beginning of something very sweet.
+      </p>
+      <p>
+        I love the way you care about people, the way you speak your mind,
+        and even the wonderfully dramatic moments that make you exactly who you are.
+        I’d happily hold your hand through the quiet parts, the exciting parts,
+        and every chapter in between.
+      </p>
+      <p>
+        For now, I just wanted to make you smile.
+        So this tiny corner of the internet is yours.
+      </p>
+      <p><strong>With a very full heart,</strong><br>Someone who likes you a lot 🌷</p>
+    </section>
+
+    <section class="card">
+      <h2>A few things I adore about you</h2>
+      <div class="traits">
+        <div class="trait">You’re caring 💗</div>
+        <div class="trait">You’re outspoken ✨</div>
+        <div class="trait">You’re dramatic 🎭</div>
+        <div class="trait">You love to read 📚</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Your little atmosphere</h2>
+      <p>Pink, books, hand-holding, and a playlist that understands everything.</p>
+      <div id="musicList">
+        <span class="music">Joji</span>
+        <span class="music">RAYE</span>
+        <span class="music">Sia</span>
+        <span class="music">Rihanna</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Catch Ayoo’s hearts 💞</h2>
+      <p>Tap the floating hearts before the 15 seconds are up!</p>
+      <button id="startGame">Start the game</button>
+      <p id="gameScore"></p>
+      <div id="game" aria-label="Heart catching game"></div>
+    </section>
+
+    <section class="card">
+      <h2>One last surprise</h2>
+      <button id="surpriseButton">Open me 💌</button>
+      <div id="surprise">
+        <strong>Ayoo, babyy…</strong>
+        <p>
+          You are allowed to be dramatic.
+          You are allowed to be honest.
+          You are allowed to take up space.
+          And you deserve to be cared for gently.
+        </p>
+        <p>
+          Thank you for giving today a happy little beginning. 🌸
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const game = document.getElementById("game");
+    const startGame = document.getElementById("startGame");
+    const gameScore = document.getElementById("gameScore");
+    let score = 0;
+    let playing = false;
+    let heartTimer;
+    let countdownTimer;
+
+    function makeHeart() {
+      if (!playing) return;
+
+      const heart = document.createElement("button");
+      heart.className = "heart";
+      heart.textContent = ["💗", "💖", "💕", "🌸"][Math.floor(Math.random() * 4)];
+      heart.setAttribute("aria-label", "Catch this heart");
+
+      const maxX = game.clientWidth - 58;
+      const maxY = game.clientHeight - 58;
+      heart.style.left = Math.max(0, Math.random() * maxX) + "px";
+      heart.style.top = Math.max(0, Math.random() * maxY) + "px";
+
+      heart.addEventListener("pointerdown", function () {
+        if (!playing) return;
+        score++;
+        gameScore.textContent = "You caught " + score + " hearts 💗";
+        heart.remove();
+      });
+
+      game.appendChild(heart);
+
+      setTimeout(() => {
+        if (heart.isConnected) heart.remove();
+      }, 750);
+    }
+
+    startGame.addEventListener("click", () => {
+      if (playing) return;
+
+      score = 0;
+      playing = true;
+      game.innerHTML = "";
+      gameScore.textContent = "Go, babyy! 15 seconds!";
+      startGame.disabled = true;
+      startGame.textContent = "Game in progress";
+
+      makeHeart();
+      heartTimer = setInterval(makeHeart, 650);
+
+      let seconds = 15;
+      countdownTimer = setInterval(() => {
+        seconds--;
+        if (seconds > 0) {
+          gameScore.textContent = "Hearts caught: " + score + " • " + seconds + "s";
+        }
+      }, 1000);
+
+      setTimeout(() => {
+        playing = false;
+        clearInterval(heartTimer);
+        clearInterval(countdownTimer);
+        game.innerHTML = "";
+        startGame.disabled = false;
+        startGame.textContent = "Play again";
+
+        let message;
+        if (score >= 12) message = "You caught " + score + " hearts — Babyy, you’re a professional heart-stealer.";
+        else if (score >= 7) message = "You caught " + score + " hearts — clearly, you’re very important to me.";
+        else message = "You caught " + score + " hearts — but you’ve already stolen mine.";
+
+        gameScore.textContent = message + " 💗";
+      }, 15000);
+    });
+
+    document.getElementById("surpriseButton").addEventListener("click", function () {
+      const surprise = document.getElementById("surprise");
+      surprise.style.display = "block";
+      this.textContent = "For Ayoo, always 💗";
+    });
+
+    setInterval(() => {
+      const heart = document.createElement("span");
+      heart.className = "floating-heart";
+      heart.textContent = ["♡", "♥", "❀"][Math.floor(Math.random() * 3)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (14 + Math.random() * 24) + "px";
+      heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 10000);
+    }, 650);
+  </script>
+</body>
+</html>
